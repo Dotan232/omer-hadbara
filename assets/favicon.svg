@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="sg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D7377"/>
+      <stop offset="100%" stop-color="#065A5C"/>
+    </linearGradient>
+  </defs>
+  <!-- Shield -->
+  <path d="M8 8 Q8 4 12 4 L52 4 Q56 4 56 8 L56 32 Q56 50 32 62 Q8 50 8 32 Z" fill="url(#sg)"/>
+  <!-- Inner border -->
+  <path d="M12 10 Q12 7 15 7 L49 7 Q52 7 52 10 L52 31 Q52 46 32 56 Q12 46 12 31 Z" fill="#0D7377" opacity="0.5"/>
+  <!-- Bug body -->
+  <ellipse cx="32" cy="24" rx="4" ry="5" fill="white"/>
+  <ellipse cx="32" cy="31" rx="5" ry="6" fill="white"/>
+  <ellipse cx="32" cy="39" rx="5.5" ry="7" fill="white"/>
+  <!-- Crosshair circle -->
+  <circle cx="32" cy="32" r="16" fill="none" stroke="white" stroke-width="1.5"/>
+  <!-- Crosshair lines -->
+  <line x1="32" y1="12" x2="32" y2="20" stroke="white" stroke-width="1.5"/>
+  <line x1="32" y1="44" x2="32" y2="52" stroke="white" stroke-width="1.5"/>
+  <line x1="12" y1="32" x2="20" y2="32" stroke="white" stroke-width="1.5"/>
+  <line x1="44" y1="32" x2="52" y2="32" stroke="white" stroke-width="1.5"/>
+  <!-- Antennae -->
+  <line x1="30" y1="20" x2="24" y2="12" stroke="white" stroke-width="1"/>
+  <line x1="34" y1="20" x2="40" y2="12" stroke="white" stroke-width="1"/>
+  <!-- Legs -->
+  <line x1="27" y1="27" x2="18" y2="22" stroke="white" stroke-width="1"/>
+  <line x1="37" y1="27" x2="46" y2="22" stroke="white" stroke-width="1"/>
+  <line x1="27" y1="33" x2="17" y2="33" stroke="white" stroke-width="1"/>
+  <line x1="37" y1="33" x2="47" y2="33" stroke="white" stroke-width="1"/>
+  <line x1="27" y1="39" x2="19" y2="45" stroke="white" stroke-width="1"/>
+  <line x1="37" y1="39" x2="45" y2="45" stroke="white" stroke-width="1"/>
+</svg>

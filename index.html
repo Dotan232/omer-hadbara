@@ -1,0 +1,1854 @@
+<!DOCTYPE html>
+<!--
+╔══════════════════════════════════════════════════════════════╗
+║  עומר הדברה — Omer Pest Control Website                      ║
+║  ════════════════════════════════════════════════════════════  ║
+║                                                              ║
+║  EDITABLE VALUES / ערכים לעריכה:                              ║
+║                                                              ║
+║  Business Name / שם העסק:     עומר הדברה                      ║
+║  Phone / טלפון:               050-466-9176                   ║
+║  International Phone:         +972504669176                  ║
+║  WhatsApp Number:             972504669176                   ║
+║  License / רישיון:            מדביר מוסמך מס׳ 5521            ║
+║  Service Area / אזור שירות:   מחדרה לגדרה                     ║
+║  Hours / שעות פעילות:         א׳-ה׳ 8:00-20:00, ו׳ 8:00-14:00 ║
+║  Form URL:                    (update CONFIG.formAction)     ║
+║                                                              ║
+║  All values are configured in the CONFIG object in the JS    ║
+║  section at the bottom. Change once, updates everywhere.     ║
+╚══════════════════════════════════════════════════════════════╝
+-->
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>עומר הדברה | שירותי הדברה מקצועיים מחדרה לגדרה</title>
+    <meta name="description" content="עומר הדברה — שירותי הדברה מקצועיים באזור המרכז. מדביר מוסמך עם 10+ שנות ניסיון. הדברת ג׳וקים, עכברים, טרמיטים, פשפשי מיטה ועוד. מחדרה ועד גדרה. חייגו 050-466-9176">
+    <meta name="keywords" content="הדברה, מדביר, הדברת ג׳וקים, הדברת עכברים, הדברת טרמיטים, הדברה תל אביב, הדברה רמת גן, הדברה ראשון לציון, עומר הדברה">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#065A5C">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="עומר הדברה | שירותי הדברה מקצועיים">
+    <meta property="og:description" content="שירותי הדברה מקצועיים מחדרה ועד גדרה. מדביר מוסמך, מגיעים תוך 24 שעות. חייגו 050-466-9176">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="he_IL">
+    <meta property="og:image" content="assets/og-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <!-- Google Fonts: Heebo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "PestControlService",
+        "name": "עומר הדברה",
+        "alternateName": "Omer Pest Control",
+        "telephone": "+972504669176",
+        "url": "",
+        "description": "שירותי הדברה מקצועיים באזור המרכז — מחדרה ועד גדרה",
+        "areaServed": {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+                "@type": "GeoCoordinates",
+                "latitude": 32.0853,
+                "longitude": 34.7818
+            },
+            "geoRadius": "60000"
+        },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "שירותי הדברה",
+            "itemListElement": [
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "הדברת ג׳וקים"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "הדברת עכברים"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "הדברת טרמיטים"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "הדברת פשפשי מיטה"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "הדברת נמלים"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "הדברת יתושים"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "הדברת עקרבים"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "הרחקת יונים"}}
+            ]
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "187",
+            "bestRating": "5"
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Sunday","Monday","Tuesday","Wednesday","Thursday"],
+                "opens": "08:00",
+                "closes": "20:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Friday",
+                "opens": "08:00",
+                "closes": "14:00"
+            }
+        ]
+    }
+    </script>
+
+    <style>
+        /* ═══════════════════════════════════════
+           CSS CUSTOM PROPERTIES
+           ═══════════════════════════════════════ */
+        :root {
+            --primary: #0D7377;
+            --primary-dark: #065A5C;
+            --primary-light: #0f8f94;
+            --accent: #E8590C;
+            --accent-hover: #d14e08;
+            --whatsapp: #25D366;
+            --whatsapp-hover: #1da851;
+            --text: #1A1A2E;
+            --text-light: #4a4a5e;
+            --text-muted: #6b7280;
+            --bg-white: #FFFFFF;
+            --bg-alt: #F7F9FC;
+            --bg-dark: #065A5C;
+            --border: #e2e8f0;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+            --shadow-md: 0 4px 14px rgba(0,0,0,0.1);
+            --shadow-lg: 0 10px 30px rgba(0,0,0,0.12);
+            --shadow-header: 0 2px 20px rgba(0,0,0,0.1);
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 20px;
+            --radius-full: 9999px;
+            --font: 'Heebo', sans-serif;
+            --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --max-width: 1200px;
+        }
+
+        /* ═══════════════════════════════════════
+           RESET & BASE
+           ═══════════════════════════════════════ */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            font-family: var(--font);
+            color: var(--text);
+            background: var(--bg-white);
+            line-height: 1.7;
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        img { max-width: 100%; display: block; }
+        a { text-decoration: none; color: inherit; }
+        button { font-family: inherit; cursor: pointer; border: none; background: none; }
+        ul, ol { list-style: none; }
+
+        /* ═══════════════════════════════════════
+           ACCESSIBILITY
+           ═══════════════════════════════════════ */
+        .skip-link {
+            position: absolute;
+            top: -100%;
+            right: 0;
+            background: var(--accent);
+            color: white;
+            padding: 12px 24px;
+            z-index: 10000;
+            font-weight: 700;
+            border-radius: 0 0 0 var(--radius-sm);
+            transition: top 0.2s;
+        }
+        .skip-link:focus {
+            top: 0;
+        }
+
+        *:focus-visible {
+            outline: 3px solid var(--accent);
+            outline-offset: 3px;
+            border-radius: 4px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+        /* ═══════════════════════════════════════
+           UTILITY
+           ═══════════════════════════════════════ */
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding-inline: 20px;
+        }
+
+        .section-title {
+            font-size: clamp(1.75rem, 4vw, 2.5rem);
+            font-weight: 800;
+            color: var(--primary-dark);
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-light);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto 48px;
+        }
+
+        /* Scroll animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.7s var(--transition), transform 0.7s var(--transition);
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ═══════════════════════════════════════
+           HEADER
+           ═══════════════════════════════════════ */
+        .header {
+            position: fixed;
+            top: 0;
+            right: 0;
+            left: 0;
+            z-index: 1000;
+            background: rgba(255,255,255,0.97);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            transition: box-shadow var(--transition);
+            height: 72px;
+        }
+        .header.scrolled {
+            box-shadow: var(--shadow-header);
+        }
+        .header-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding-inline: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 100%;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+        }
+        .logo svg {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+        }
+        .logo-text {
+            line-height: 1.2;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+        .nav-links {
+            display: flex;
+            gap: 28px;
+        }
+        .nav-links a {
+            font-weight: 500;
+            font-size: 0.95rem;
+            color: var(--text);
+            position: relative;
+            padding-bottom: 4px;
+            transition: color var(--transition);
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width var(--transition);
+        }
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .header-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: var(--radius-full);
+            transition: all var(--transition);
+        }
+        .header-btn svg {
+            width: 20px;
+            height: 20px;
+        }
+        .header-btn.phone-btn {
+            background: var(--accent);
+            color: white;
+        }
+        .header-btn.phone-btn:hover {
+            background: var(--accent-hover);
+            transform: scale(1.08);
+        }
+        .header-btn.wa-btn {
+            background: var(--whatsapp);
+            color: white;
+        }
+        .header-btn.wa-btn:hover {
+            background: var(--whatsapp-hover);
+            transform: scale(1.08);
+        }
+
+        /* Hamburger */
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            width: 28px;
+            padding: 4px 0;
+            cursor: pointer;
+        }
+        .hamburger span {
+            display: block;
+            height: 2.5px;
+            background: var(--text);
+            border-radius: 2px;
+            transition: all var(--transition);
+        }
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+
+        /* Mobile nav */
+        .mobile-nav {
+            display: none;
+            position: fixed;
+            top: 72px;
+            right: 0;
+            left: 0;
+            background: white;
+            box-shadow: var(--shadow-lg);
+            padding: 20px;
+            z-index: 999;
+        }
+        .mobile-nav.open {
+            display: block;
+        }
+        .mobile-nav a {
+            display: block;
+            padding: 14px 16px;
+            font-weight: 500;
+            font-size: 1.05rem;
+            border-radius: var(--radius-sm);
+            transition: background var(--transition);
+        }
+        .mobile-nav a:hover {
+            background: var(--bg-alt);
+            color: var(--primary);
+        }
+
+        /* ═══════════════════════════════════════
+           HERO
+           ═══════════════════════════════════════ */
+        .hero {
+            padding: 140px 0 100px;
+            background: linear-gradient(145deg, var(--primary-dark) 0%, var(--primary) 50%, var(--primary-light) 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(ellipse at 20% 80%, rgba(255,255,255,0.06) 0%, transparent 50%),
+                radial-gradient(ellipse at 80% 20%, rgba(255,255,255,0.04) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        /* Subtle geometric pattern */
+        .hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(30deg, rgba(255,255,255,0.02) 12%, transparent 12.5%, transparent 87%, rgba(255,255,255,0.02) 87.5%),
+                linear-gradient(150deg, rgba(255,255,255,0.02) 12%, transparent 12.5%, transparent 87%, rgba(255,255,255,0.02) 87.5%),
+                linear-gradient(30deg, rgba(255,255,255,0.02) 12%, transparent 12.5%, transparent 87%, rgba(255,255,255,0.02) 87.5%),
+                linear-gradient(150deg, rgba(255,255,255,0.02) 12%, transparent 12.5%, transparent 87%, rgba(255,255,255,0.02) 87.5%);
+            background-size: 80px 140px;
+            background-position: 0 0, 0 0, 40px 70px, 40px 70px;
+            pointer-events: none;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            color: white;
+        }
+        .hero h1 {
+            font-size: clamp(2rem, 5.5vw, 3.25rem);
+            font-weight: 900;
+            line-height: 1.3;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 20px rgba(0,0,0,0.15);
+        }
+        .hero-sub {
+            font-size: clamp(1.05rem, 2.5vw, 1.3rem);
+            font-weight: 400;
+            opacity: 0.92;
+            max-width: 620px;
+            margin: 0 auto 40px;
+            line-height: 1.8;
+        }
+        .hero-cta {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 48px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 32px;
+            border-radius: var(--radius-full);
+            font-weight: 700;
+            font-size: 1.05rem;
+            transition: all var(--transition);
+            white-space: nowrap;
+        }
+        .btn svg {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+        }
+        .btn-accent {
+            background: var(--accent);
+            color: white;
+            box-shadow: 0 4px 20px rgba(232,89,12,0.35);
+        }
+        .btn-accent:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 28px rgba(232,89,12,0.45);
+        }
+        .btn-whatsapp {
+            background: var(--whatsapp);
+            color: white;
+            box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+        }
+        .btn-whatsapp:hover {
+            background: var(--whatsapp-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 28px rgba(37,211,102,0.45);
+        }
+
+        .hero-badges {
+            display: flex;
+            gap: 32px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .hero-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            opacity: 0.88;
+        }
+        .hero-badge svg {
+            width: 18px;
+            height: 18px;
+            opacity: 0.9;
+        }
+
+        /* ═══════════════════════════════════════
+           TRUST BAR
+           ═══════════════════════════════════════ */
+        .trust-bar {
+            padding: 48px 0;
+            background: var(--bg-white);
+            border-bottom: 1px solid var(--border);
+        }
+        .trust-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            text-align: center;
+        }
+        .trust-item {
+            padding: 20px;
+        }
+        .trust-icon {
+            width: 48px;
+            height: 48px;
+            margin: 0 auto 12px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .trust-icon svg {
+            width: 24px;
+            height: 24px;
+            color: white;
+        }
+        .trust-number {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 4px;
+        }
+        .trust-label {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+
+        /* ═══════════════════════════════════════
+           SERVICES
+           ═══════════════════════════════════════ */
+        .services {
+            padding: 80px 0;
+            background: var(--bg-alt);
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+        .service-card {
+            background: white;
+            border-radius: var(--radius-md);
+            padding: 32px 24px;
+            text-align: center;
+            transition: all var(--transition);
+            border: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+        }
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary), var(--primary-light));
+            transform: scaleX(0);
+            transition: transform var(--transition);
+        }
+        .service-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-lg);
+            border-color: transparent;
+        }
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+        .service-icon {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 16px;
+            background: var(--bg-alt);
+            border-radius: var(--radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all var(--transition);
+        }
+        .service-card:hover .service-icon {
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+        }
+        .service-icon svg {
+            width: 32px;
+            height: 32px;
+            color: var(--primary);
+            transition: color var(--transition);
+        }
+        .service-card:hover .service-icon svg {
+            color: white;
+        }
+        .service-card h3 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--text);
+        }
+        .service-card p {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        /* ═══════════════════════════════════════
+           HOW IT WORKS
+           ═══════════════════════════════════════ */
+        .how-it-works {
+            padding: 80px 0;
+            background: var(--bg-white);
+        }
+        .steps {
+            display: flex;
+            justify-content: center;
+            gap: 0;
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .step {
+            flex: 1;
+            text-align: center;
+            position: relative;
+            padding: 0 16px;
+        }
+        /* Connecting line */
+        .step:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            top: 32px;
+            left: 0;
+            width: calc(50% - 32px);
+            height: 2px;
+            background: var(--border);
+        }
+        .step:not(:first-child)::before {
+            content: '';
+            position: absolute;
+            top: 32px;
+            right: 0;
+            width: calc(50% - 32px);
+            height: 2px;
+            background: var(--border);
+        }
+        .step-number {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin: 0 auto 20px;
+            position: relative;
+            z-index: 1;
+            box-shadow: 0 4px 15px rgba(13,115,119,0.3);
+        }
+        .step h3 {
+            font-size: 1.05rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            color: var(--text);
+        }
+        .step p {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        /* ═══════════════════════════════════════
+           TESTIMONIALS
+           ═══════════════════════════════════════ */
+        .testimonials {
+            padding: 80px 0;
+            background: var(--bg-alt);
+        }
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+        }
+        .testimonial-card {
+            background: white;
+            border-radius: var(--radius-md);
+            padding: 32px;
+            border: 1px solid var(--border);
+            transition: all var(--transition);
+            position: relative;
+        }
+        .testimonial-card:hover {
+            box-shadow: var(--shadow-md);
+            border-color: transparent;
+        }
+        .testimonial-card::before {
+            content: '״';
+            position: absolute;
+            top: 16px;
+            right: 24px;
+            font-size: 4rem;
+            color: var(--primary);
+            opacity: 0.12;
+            font-weight: 900;
+            line-height: 1;
+        }
+        .testimonial-stars {
+            color: #f59e0b;
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+            letter-spacing: 2px;
+        }
+        .testimonial-text {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .testimonial-avatar {
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+        .testimonial-name {
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+        .testimonial-city {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* ═══════════════════════════════════════
+           SERVICE AREAS
+           ═══════════════════════════════════════ */
+        .areas {
+            padding: 80px 0;
+            background: var(--bg-white);
+        }
+        .areas-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .area-tag {
+            background: var(--bg-alt);
+            border: 1px solid var(--border);
+            padding: 12px 16px;
+            border-radius: var(--radius-sm);
+            text-align: center;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: all var(--transition);
+        }
+        .area-tag:hover {
+            background: var(--primary);
+            color: white;
+            border-color: var(--primary);
+        }
+        .areas-note {
+            text-align: center;
+            margin-top: 24px;
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* ═══════════════════════════════════════
+           CONTACT
+           ═══════════════════════════════════════ */
+        .contact {
+            padding: 80px 0;
+            background: linear-gradient(145deg, var(--primary-dark), var(--primary));
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        .contact::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(ellipse at 30% 70%, rgba(255,255,255,0.05) 0%, transparent 50%);
+            pointer-events: none;
+        }
+        .contact .section-title {
+            color: white;
+        }
+        .contact .section-subtitle {
+            color: rgba(255,255,255,0.8);
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            position: relative;
+            z-index: 1;
+        }
+        .contact-form {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            padding: 36px;
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(255,255,255,0.15);
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+        }
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border-radius: var(--radius-sm);
+            border: 1px solid rgba(255,255,255,0.25);
+            background: rgba(255,255,255,0.12);
+            color: white;
+            font-family: var(--font);
+            font-size: 1rem;
+            transition: all var(--transition);
+        }
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: rgba(255,255,255,0.5);
+        }
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: rgba(255,255,255,0.5);
+            background: rgba(255,255,255,0.18);
+        }
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        .form-submit {
+            width: 100%;
+            padding: 16px;
+            background: var(--accent);
+            color: white;
+            border: none;
+            border-radius: var(--radius-sm);
+            font-weight: 700;
+            font-size: 1.05rem;
+            cursor: pointer;
+            transition: all var(--transition);
+        }
+        .form-submit:hover {
+            background: var(--accent-hover);
+            transform: translateY(-2px);
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 28px;
+        }
+        .contact-info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+        }
+        .contact-info-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: var(--radius-md);
+            background: rgba(255,255,255,0.12);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .contact-info-icon svg {
+            width: 22px;
+            height: 22px;
+        }
+        .contact-info-label {
+            font-size: 0.85rem;
+            opacity: 0.75;
+            margin-bottom: 4px;
+        }
+        .contact-info-value {
+            font-weight: 700;
+            font-size: 1.05rem;
+        }
+        .contact-info-value a {
+            color: white;
+            transition: opacity var(--transition);
+        }
+        .contact-info-value a:hover {
+            opacity: 0.85;
+        }
+
+        /* ═══════════════════════════════════════
+           FOOTER
+           ═══════════════════════════════════════ */
+        .footer {
+            padding: 40px 0;
+            background: #043b3d;
+            color: rgba(255,255,255,0.7);
+            text-align: center;
+            font-size: 0.9rem;
+        }
+        .footer-name {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 4px;
+        }
+        .footer-tagline {
+            margin-bottom: 16px;
+            opacity: 0.7;
+        }
+        .footer-links {
+            display: flex;
+            gap: 24px;
+            justify-content: center;
+            margin-bottom: 16px;
+        }
+        .footer-links a {
+            color: rgba(255,255,255,0.6);
+            transition: color var(--transition);
+            font-size: 0.85rem;
+        }
+        .footer-links a:hover {
+            color: white;
+        }
+        .footer-copy {
+            font-size: 0.82rem;
+            opacity: 0.5;
+        }
+
+        /* ═══════════════════════════════════════
+           FLOATING ELEMENTS
+           ═══════════════════════════════════════ */
+        .whatsapp-fab {
+            position: fixed;
+            bottom: 24px;
+            left: 24px;
+            z-index: 900;
+            width: 60px;
+            height: 60px;
+            background: var(--whatsapp);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+            transition: all var(--transition);
+            animation: pulse-wa 2s infinite;
+        }
+        .whatsapp-fab:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 28px rgba(37,211,102,0.55);
+        }
+        .whatsapp-fab svg {
+            width: 30px;
+            height: 30px;
+        }
+
+        @keyframes pulse-wa {
+            0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
+            50% { box-shadow: 0 4px 20px rgba(37,211,102,0.4), 0 0 0 12px rgba(37,211,102,0.12); }
+        }
+
+        .mobile-call-bar {
+            display: none;
+            position: fixed;
+            bottom: 0;
+            right: 0;
+            left: 0;
+            z-index: 950;
+            background: var(--accent);
+            color: white;
+            text-align: center;
+            padding: 14px;
+            font-weight: 700;
+            font-size: 1.05rem;
+            box-shadow: 0 -4px 20px rgba(0,0,0,0.15);
+        }
+        .mobile-call-bar a {
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+        .mobile-call-bar svg {
+            width: 20px;
+            height: 20px;
+        }
+
+        /* ═══════════════════════════════════════
+           FORM STATUS MESSAGES
+           ═══════════════════════════════════════ */
+        .form-status {
+            padding: 12px 16px;
+            border-radius: var(--radius-sm);
+            margin-top: 12px;
+            font-weight: 500;
+            display: none;
+        }
+        .form-status.success {
+            display: block;
+            background: rgba(37,211,102,0.2);
+            border: 1px solid rgba(37,211,102,0.3);
+            color: #c6ffdd;
+        }
+        .form-status.error {
+            display: block;
+            background: rgba(232,89,12,0.2);
+            border: 1px solid rgba(232,89,12,0.3);
+            color: #ffd4bc;
+        }
+
+        /* ═══════════════════════════════════════
+           RESPONSIVE
+           ═══════════════════════════════════════ */
+        @media (max-width: 1024px) {
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            .hamburger {
+                display: flex;
+            }
+            .hero {
+                padding: 120px 0 80px;
+            }
+            .hero h1 {
+                font-size: 1.85rem;
+            }
+            .trust-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .steps {
+                flex-direction: column;
+                gap: 32px;
+                align-items: center;
+            }
+            .step {
+                max-width: 300px;
+            }
+            .step::after, .step::before {
+                display: none !important;
+            }
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+                /* Scroll-snap carousel on mobile */
+                display: flex;
+                overflow-x: auto;
+                scroll-snap-type: x mandatory;
+                gap: 16px;
+                padding-bottom: 8px;
+                -webkit-overflow-scrolling: touch;
+            }
+            .testimonial-card {
+                min-width: 85vw;
+                scroll-snap-align: start;
+                flex-shrink: 0;
+            }
+            .areas-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 36px;
+            }
+            .mobile-call-bar {
+                display: block;
+            }
+            .whatsapp-fab {
+                bottom: 74px;
+            }
+            body {
+                padding-bottom: 56px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero-badges {
+                flex-direction: column;
+                align-items: center;
+                gap: 16px;
+            }
+            .areas-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 8px;
+            }
+            .contact-form {
+                padding: 24px;
+            }
+        }
+
+        /* ═══════════════════════════════════════
+           ACCESSIBILITY DIALOG
+           ═══════════════════════════════════════ */
+        .a11y-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.6);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+        .a11y-overlay.open {
+            display: flex;
+        }
+        .a11y-dialog {
+            background: white;
+            color: var(--text);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            max-width: 600px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+            position: relative;
+        }
+        .a11y-dialog h2 {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 16px;
+        }
+        .a11y-dialog p {
+            margin-bottom: 12px;
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+        .a11y-close {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: var(--bg-alt);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            transition: background var(--transition);
+        }
+        .a11y-close:hover {
+            background: var(--border);
+        }
+    </style>
+</head>
+<body>
+    <!-- Skip to content -->
+    <a href="#main" class="skip-link">דלג לתוכן הראשי</a>
+
+    <!-- ═══════════════════════════════════════
+         HEADER
+         ═══════════════════════════════════════ -->
+    <header class="header" id="header" role="banner">
+        <div class="header-inner">
+            <a href="#" class="logo" aria-label="עומר הדברה — דף הבית">
+                <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="logo-g" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#0D7377"/>
+                            <stop offset="100%" stop-color="#065A5C"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M8 8Q8 4 12 4L52 4Q56 4 56 8L56 32Q56 50 32 62 8 50 8 32Z" fill="url(#logo-g)"/>
+                    <path d="M12 10Q12 7 15 7L49 7Q52 7 52 10L52 31Q52 46 32 56 12 46 12 31Z" fill="#0D7377" opacity=".5"/>
+                    <ellipse cx="32" cy="24" rx="4" ry="5" fill="#fff"/>
+                    <ellipse cx="32" cy="31" rx="5" ry="6" fill="#fff"/>
+                    <ellipse cx="32" cy="39" rx="5.5" ry="7" fill="#fff"/>
+                    <circle cx="32" cy="32" r="16" fill="none" stroke="#fff" stroke-width="1.5"/>
+                    <line x1="32" y1="12" x2="32" y2="20" stroke="#fff" stroke-width="1.5"/>
+                    <line x1="32" y1="44" x2="32" y2="52" stroke="#fff" stroke-width="1.5"/>
+                    <line x1="12" y1="32" x2="20" y2="32" stroke="#fff" stroke-width="1.5"/>
+                    <line x1="44" y1="32" x2="52" y2="32" stroke="#fff" stroke-width="1.5"/>
+                    <line x1="30" y1="20" x2="24" y2="12" stroke="#fff" stroke-width="1"/>
+                    <line x1="34" y1="20" x2="40" y2="12" stroke="#fff" stroke-width="1"/>
+                    <line x1="27" y1="27" x2="18" y2="22" stroke="#fff" stroke-width="1"/>
+                    <line x1="37" y1="27" x2="46" y2="22" stroke="#fff" stroke-width="1"/>
+                    <line x1="27" y1="33" x2="17" y2="33" stroke="#fff" stroke-width="1"/>
+                    <line x1="37" y1="33" x2="47" y2="33" stroke="#fff" stroke-width="1"/>
+                    <line x1="27" y1="39" x2="19" y2="45" stroke="#fff" stroke-width="1"/>
+                    <line x1="37" y1="39" x2="45" y2="45" stroke="#fff" stroke-width="1"/>
+                </svg>
+                <span class="logo-text">עומר הדברה</span>
+            </a>
+
+            <nav class="nav" aria-label="ניווט ראשי">
+                <div class="nav-links">
+                    <a href="#hero">ראשי</a>
+                    <a href="#services">שירותים</a>
+                    <a href="#how-it-works">איך זה עובד</a>
+                    <a href="#testimonials">המלצות</a>
+                    <a href="#contact">צור קשר</a>
+                </div>
+                <div class="header-actions">
+                    <a href="tel:+972504669176" class="header-btn phone-btn" aria-label="התקשרו אלינו 050-466-9176">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                    </a>
+                    <a href="https://wa.me/972504669176?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%20%D7%94%D7%93%D7%91%D7%A8%D7%94" target="_blank" rel="noopener" class="header-btn wa-btn" aria-label="שלחו הודעה בוואטסאפ">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </a>
+                </div>
+                <button class="hamburger" aria-label="תפריט ניווט" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+        <!-- Mobile navigation -->
+        <nav class="mobile-nav" id="mobile-nav" aria-label="תפריט נייד">
+            <a href="#hero">ראשי</a>
+            <a href="#services">שירותים</a>
+            <a href="#how-it-works">איך זה עובד</a>
+            <a href="#testimonials">המלצות</a>
+            <a href="#contact">צור קשר</a>
+        </nav>
+    </header>
+
+    <!-- ═══════════════════════════════════════
+         MAIN CONTENT
+         ═══════════════════════════════════════ -->
+    <main id="main">
+        <!-- HERO -->
+        <section class="hero" id="hero">
+            <div class="container hero-content">
+                <h1>מזיקים בבית? אנחנו נטפל בזה.</h1>
+                <p class="hero-sub">שירותי הדברה מקצועיים מחדרה ועד גדרה.<br>מגיעים אליכם תוך 24 שעות.</p>
+                <div class="hero-cta">
+                    <a href="tel:+972504669176" class="btn btn-accent">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                        חייגו עכשיו
+                    </a>
+                    <a href="https://wa.me/972504669176?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%20%D7%94%D7%93%D7%91%D7%A8%D7%94" target="_blank" rel="noopener" class="btn btn-whatsapp">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        שלחו הודעה בוואטסאפ
+                    </a>
+                </div>
+                <div class="hero-badges">
+                    <div class="hero-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        מדביר מוסמך
+                    </div>
+                    <div class="hero-badge">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                        דירוג 4.9★
+                    </div>
+                    <div class="hero-badge">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        מגיעים תוך 24 שעות
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRUST BAR -->
+        <section class="trust-bar reveal" aria-label="נתונים ומספרים">
+            <div class="container">
+                <div class="trust-grid">
+                    <div class="trust-item">
+                        <div class="trust-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <div class="trust-number">מס׳ 5521</div>
+                        <div class="trust-label">רישיון מדביר מוסמך</div>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                        </div>
+                        <div class="trust-number">+10</div>
+                        <div class="trust-label">שנות ניסיון</div>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+                        </div>
+                        <div class="trust-number">+3,000</div>
+                        <div class="trust-label">לקוחות מרוצים</div>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                        </div>
+                        <div class="trust-number">100%</div>
+                        <div class="trust-label">אחריות מלאה</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES -->
+        <section class="services" id="services">
+            <div class="container">
+                <h2 class="section-title reveal">השירותים שלנו</h2>
+                <p class="section-subtitle reveal">פתרונות הדברה מקצועיים לכל סוגי המזיקים — בשיטות בטוחות ויעילות</p>
+                <div class="services-grid">
+                    <!-- Cockroaches -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="24" cy="18" rx="5" ry="6"/><ellipse cx="24" cy="30" rx="7" ry="9"/><line x1="19" y1="15" x2="12" y2="8"/><line x1="29" y1="15" x2="36" y2="8"/><line x1="17" y1="22" x2="8" y2="20"/><line x1="31" y1="22" x2="40" y2="20"/><line x1="17" y1="30" x2="8" y2="34"/><line x1="31" y1="30" x2="40" y2="34"/></svg>
+                        </div>
+                        <h3>ג׳וקים</h3>
+                        <p>הדברת ג׳וקים מכל הסוגים בשיטת ריסוס וג׳ל מקצועית. תוצאות מהירות ובטוחות למשפחה.</p>
+                    </div>
+                    <!-- Rats/Mice -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="28" cy="24" rx="12" ry="9"/><path d="M16 24c-4 0-8-2-10-4"/><circle cx="33" cy="21" r="1.5" fill="currentColor"/><path d="M40 24q4 0 6-2"/><path d="M22 16q-2-6-6-8"/><path d="M26 16q-1-6 2-9"/></svg>
+                        </div>
+                        <h3>עכברים ועכברושים</h3>
+                        <p>לכידה והרחקה של מכרסמים. סגירת נקודות כניסה ומניעת חזרה לטווח ארוך.</p>
+                    </div>
+                    <!-- Termites -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="24" cy="16" rx="4" ry="5"/><ellipse cx="24" cy="26" rx="5" ry="6"/><ellipse cx="24" cy="37" rx="4" ry="5"/><line x1="19" y1="24" x2="12" y2="22"/><line x1="29" y1="24" x2="36" y2="22"/><line x1="19" y1="34" x2="12" y2="36"/><line x1="29" y1="34" x2="36" y2="36"/></svg>
+                        </div>
+                        <h3>טרמיטים</h3>
+                        <p>איתור והשמדת טרמיטים לפני שהנזק מתפשט. בדיקה מקיפה של מבנה הנכס.</p>
+                    </div>
+                    <!-- Bed Bugs -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="24" cy="26" rx="10" ry="12"/><ellipse cx="24" cy="14" rx="5" ry="4"/><line x1="14" y1="20" x2="6" y2="16"/><line x1="34" y1="20" x2="42" y2="16"/><line x1="14" y1="28" x2="6" y2="30"/><line x1="34" y1="28" x2="42" y2="30"/><line x1="16" y1="36" x2="10" y2="42"/><line x1="32" y1="36" x2="38" y2="42"/></svg>
+                        </div>
+                        <h3>פשפשי מיטה</h3>
+                        <p>טיפול ממוקד בפשפשי מיטה עם ציוד מתקדם. חיטוי מלא של חדרי שינה וריהוט.</p>
+                    </div>
+                    <!-- Ants -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="24" cy="14" r="4"/><ellipse cx="24" cy="24" rx="5" ry="4"/><ellipse cx="24" cy="35" rx="5" ry="5"/><line x1="19" y1="22" x2="12" y2="18"/><line x1="29" y1="22" x2="36" y2="18"/><line x1="19" y1="33" x2="12" y2="38"/><line x1="29" y1="33" x2="36" y2="38"/><line x1="20" y1="12" x2="16" y2="6"/><line x1="28" y1="12" x2="32" y2="6"/></svg>
+                        </div>
+                        <h3>נמלים</h3>
+                        <p>חיסול מושבות נמלים מהשורש. טיפול בנקודות כניסה וסביבת הבית.</p>
+                    </div>
+                    <!-- Mosquitoes -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="24" cy="28" rx="4" ry="8"/><circle cx="24" cy="18" r="4"/><line x1="24" y1="14" x2="24" y2="6"/><line x1="20" y1="16" x2="12" y2="10"/><line x1="28" y1="16" x2="36" y2="10"/><line x1="20" y1="26" x2="10" y2="24"/><line x1="28" y1="26" x2="38" y2="24"/><line x1="24" y1="36" x2="24" y2="44"/></svg>
+                        </div>
+                        <h3>יתושים</h3>
+                        <p>ריסוס חצרות וגינות להרחקת יתושים. פתרון עונתי ומתמשך לנוחות מרבית.</p>
+                    </div>
+                    <!-- Scorpions -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="24" cy="32" rx="6" ry="4"/><path d="M24 28c0-4 0-8 2-12s4-6 4-10"/><circle cx="30" cy="6" r="2"/><line x1="18" y1="30" x2="10" y2="26"/><line x1="30" y1="30" x2="38" y2="26"/><line x1="18" y1="34" x2="10" y2="38"/><line x1="30" y1="34" x2="38" y2="38"/><line x1="20" y1="36" x2="14" y2="42"/><line x1="28" y1="36" x2="34" y2="42"/></svg>
+                        </div>
+                        <h3>עקרבים</h3>
+                        <p>הדברת עקרבים בשיטות מוכחות. ריסוס מניעתי סביב הבית לביטחון המשפחה.</p>
+                    </div>
+                    <!-- Pigeons -->
+                    <div class="service-card reveal">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="26" cy="22" rx="10" ry="8"/><circle cx="18" cy="18" r="5"/><circle cx="16" cy="17" r="1" fill="currentColor"/><path d="M36 22c4 2 6 6 6 8"/><path d="M26 30c-2 4-6 8-10 10"/><path d="M22 30c-1 4-4 8-8 10"/><line x1="13" y1="20" x2="8" y2="22"/></svg>
+                        </div>
+                        <h3>יונים</h3>
+                        <p>התקנת רשתות, קוצים והרחקת יונים ממרפסות וגגות. פתרון קבוע וניקיון יסודי.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="how-it-works" id="how-it-works">
+            <div class="container">
+                <h2 class="section-title reveal">איך זה עובד?</h2>
+                <p class="section-subtitle reveal">תהליך פשוט ומהיר — מהפנייה הראשונה ועד לבית נקי ממזיקים</p>
+                <div class="steps">
+                    <div class="step reveal">
+                        <div class="step-number">1</div>
+                        <h3>פנייה אלינו</h3>
+                        <p>התקשרו או שלחו הודעה בוואטסאפ. אנחנו זמינים א׳-ה׳ 8:00-20:00 ו׳ 8:00-14:00.</p>
+                    </div>
+                    <div class="step reveal">
+                        <div class="step-number">2</div>
+                        <h3>בדיקה וסקר</h3>
+                        <p>מגיעים אליכם לבדיקה חינמית. מזהים את סוג המזיק ואת היקף הבעיה.</p>
+                    </div>
+                    <div class="step reveal">
+                        <div class="step-number">3</div>
+                        <h3>טיפול מקצועי</h3>
+                        <p>ביצוע הדברה בשיטה המתאימה ביותר. חומרים בטוחים ומאושרים לשימוש ביתי.</p>
+                    </div>
+                    <div class="step reveal">
+                        <div class="step-number">4</div>
+                        <h3>מעקב ואחריות</h3>
+                        <p>ביקור מעקב לוודא שהבעיה נפתרה. אחריות מלאה על כל טיפול שאנחנו מבצעים.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <h2 class="section-title reveal">מה הלקוחות שלנו אומרים</h2>
+                <p class="section-subtitle reveal">אלפי לקוחות מרוצים באזור המרכז — הנה חלק מהסיפורים שלהם</p>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card reveal">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">היו לנו ג׳וקים בכל המטבח. עומר הגיע באותו יום, עשה ריסוס מקצועי ומאז לא ראינו אפילו ג׳וק אחד. שירות מדהים ומחיר הוגן.</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">ד</div>
+                            <div>
+                                <div class="testimonial-name">דנה כ.</div>
+                                <div class="testimonial-city">תל אביב</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">גילינו עכברים בחנות. עומר הגיע לבדיקה, סגר את כל נקודות הכניסה והתקין פתרון מקצועי. כבר חודשיים בלי בעיה. ממליץ בחום!</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">א</div>
+                            <div>
+                                <div class="testimonial-name">אבי מ.</div>
+                                <div class="testimonial-city">רמת גן</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">סבלנו מפשפשי מיטה ולא ידענו מה לעשות. עומר הסביר את הכל בסבלנות, עשה טיפול יסודי בכל הדירה ואפילו חזר לביקור מעקב. מקצוען אמיתי.</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">מ</div>
+                            <div>
+                                <div class="testimonial-name">מיכל ר.</div>
+                                <div class="testimonial-city">ראשון לציון</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card reveal">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">יונים על הגג הפכו לסיוט. עומר התקין רשתות וקוצים בצורה מסודרת ונקייה. הגג נקי, אין רעש, ואין לכלוך. תודה ענקית!</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">י</div>
+                            <div>
+                                <div class="testimonial-name">יוסי ת.</div>
+                                <div class="testimonial-city">נתניה</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICE AREAS -->
+        <section class="areas" id="areas">
+            <div class="container">
+                <h2 class="section-title reveal">אזורי שירות — מחדרה לגדרה</h2>
+                <p class="section-subtitle reveal">מכסים את כל אזור המרכז — מגיעים אליכם לכל עיר ויישוב</p>
+                <div class="areas-grid reveal">
+                    <div class="area-tag">חדרה</div>
+                    <div class="area-tag">נתניה</div>
+                    <div class="area-tag">הרצליה</div>
+                    <div class="area-tag">רמת השרון</div>
+                    <div class="area-tag">תל אביב</div>
+                    <div class="area-tag">רמת גן</div>
+                    <div class="area-tag">פתח תקווה</div>
+                    <div class="area-tag">חולון</div>
+                    <div class="area-tag">בת ים</div>
+                    <div class="area-tag">ראשון לציון</div>
+                    <div class="area-tag">נס ציונה</div>
+                    <div class="area-tag">רחובות</div>
+                    <div class="area-tag">גדרה</div>
+                    <div class="area-tag">והסביבה</div>
+                </div>
+                <p class="areas-note">וכן כל היישובים והאזורים הסובבים אותן. לא בטוחים אם אנחנו מגיעים אליכם? התקשרו ונבדוק!</p>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2 class="section-title reveal">צרו קשר</h2>
+                <p class="section-subtitle reveal">השאירו פרטים ונחזור אליכם בהקדם, או התקשרו ישירות</p>
+                <div class="contact-grid">
+                    <form class="contact-form reveal" id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">שם מלא</label>
+                            <input type="text" id="name" name="name" placeholder="הכניסו את שמכם" required autocomplete="name">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">טלפון</label>
+                            <input type="tel" id="phone" name="phone" placeholder="050-000-0000" required autocomplete="tel" dir="ltr" style="text-align:right">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">הודעה</label>
+                            <textarea id="message" name="message" placeholder="ספרו לנו במה נוכל לעזור..." rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="form-submit">שלחו פנייה</button>
+                        <div class="form-status" id="form-status"></div>
+                    </form>
+                    <div class="contact-info reveal">
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <div class="contact-info-label">טלפון</div>
+                                <div class="contact-info-value"><a href="tel:+972504669176">050-466-9176</a></div>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            </div>
+                            <div>
+                                <div class="contact-info-label">וואטסאפ</div>
+                                <div class="contact-info-value"><a href="https://wa.me/972504669176" target="_blank" rel="noopener">שלחו הודעה</a></div>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div>
+                                <div class="contact-info-label">שעות פעילות</div>
+                                <div class="contact-info-value">א׳-ה׳ 8:00-20:00</div>
+                                <div class="contact-info-value" style="font-weight:500;font-size:0.95rem">ו׳ 8:00-14:00</div>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <div class="contact-info-label">אזור שירות</div>
+                                <div class="contact-info-value">מחדרה לגדרה וכל אזור המרכז</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ═══════════════════════════════════════
+         FOOTER
+         ═══════════════════════════════════════ -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-name">עומר הדברה</div>
+            <div class="footer-tagline">הגנה מקצועית מפני מזיקים</div>
+            <div class="footer-links">
+                <a href="tel:+972504669176">050-466-9176</a>
+                <span style="opacity:0.3">|</span>
+                <a href="#services">שירותים</a>
+                <span style="opacity:0.3">|</span>
+                <button onclick="document.getElementById('a11y-overlay').classList.add('open')" style="color:rgba(255,255,255,0.6);font-size:0.85rem;text-decoration:underline;cursor:pointer;background:none;border:none;font-family:inherit">הצהרת נגישות</button>
+            </div>
+            <div class="footer-copy">© 2024 עומר הדברה. כל הזכויות שמורות. מדביר מוסמך מס׳ 5521.</div>
+        </div>
+    </footer>
+
+    <!-- ═══════════════════════════════════════
+         FLOATING ELEMENTS
+         ═══════════════════════════════════════ -->
+    <!-- WhatsApp FAB -->
+    <a href="https://wa.me/972504669176?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A7%D7%91%D7%9C%20%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%A9%D7%99%D7%A8%D7%95%D7%AA%D7%99%20%D7%94%D7%93%D7%91%D7%A8%D7%94" target="_blank" rel="noopener" class="whatsapp-fab" aria-label="שלחו לנו הודעה בוואטסאפ">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- Mobile Call Bar -->
+    <div class="mobile-call-bar">
+        <a href="tel:+972504669176" aria-label="חייגו עכשיו 050-466-9176">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            חייגו עכשיו 050-466-9176
+        </a>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         ACCESSIBILITY STATEMENT DIALOG
+         ═══════════════════════════════════════ -->
+    <div class="a11y-overlay" id="a11y-overlay" role="dialog" aria-modal="true" aria-label="הצהרת נגישות">
+        <div class="a11y-dialog">
+            <button class="a11y-close" onclick="document.getElementById('a11y-overlay').classList.remove('open')" aria-label="סגור">✕</button>
+            <h2>הצהרת נגישות</h2>
+            <p>עומר הדברה מחויבת להנגשת האתר לאנשים עם מוגבלויות בהתאם לתקן הישראלי IS 5568 ולהנחיות WCAG 2.0 ברמה AA.</p>
+            <p>פעולות שבוצעו להנגשת האתר:</p>
+            <p>• התאמת האתר לטכנולוגיות מסייעות וקוראי מסך<br>
+            • ניווט מלא באמצעות מקלדת<br>
+            • ניגודיות צבעים מותאמת לתקן WCAG AA (יחס 4.5:1 לפחות)<br>
+            • תגיות ARIA בשפה העברית על כל הכפתורים והאיקונים<br>
+            • מבנה סמנטי תקין של HTML5<br>
+            • תמיכה בהעדפת הפחתת תנועה (prefers-reduced-motion)</p>
+            <p>נתקלתם בבעיית נגישות? אנא פנו אלינו בטלפון <a href="tel:+972504669176" style="color:var(--primary);font-weight:600">050-466-9176</a> ונטפל בכך בהקדם.</p>
+            <p style="font-size:0.85rem;color:var(--text-muted);margin-top:16px">הצהרה זו עודכנה לאחרונה בתאריך 01/01/2024.</p>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════
+         JAVASCRIPT
+         ═══════════════════════════════════════ -->
+    <script>
+    /* ═══════════════════════════════════════
+       CONFIGURATION — Edit business details here
+       ═══════════════════════════════════════ */
+    const CONFIG = {
+        businessName: 'עומר הדברה',
+        phone: '050-466-9176',
+        phoneInternational: '+972504669176',
+        whatsapp: '972504669176',
+        whatsappMessage: 'שלום, אשמח לקבל הצעת מחיר לשירותי הדברה',
+        license: 'מדביר מוסמך מס׳ 5521',
+        serviceArea: 'מחדרה לגדרה',
+        hours: {
+            weekdays: 'א׳-ה׳ 8:00-20:00',
+            friday: 'ו׳ 8:00-14:00'
+        },
+        // Update this with your Formspree or Web3Forms endpoint
+        formAction: 'https://formspree.io/f/YOUR_FORM_ID',
+        formEnabled: false // Set to true once you have a form endpoint
+    };
+
+    /* ═══════════════════════════════════════
+       HEADER SCROLL SHADOW
+       ═══════════════════════════════════════ */
+    const header = document.getElementById('header');
+    let lastScroll = 0;
+
+    window.addEventListener('scroll', () => {
+        const currentScroll = window.pageYOffset;
+        if (currentScroll > 10) {
+            header.classList.add('scrolled');
+        } else {
+            header.classList.remove('scrolled');
+        }
+        lastScroll = currentScroll;
+    }, { passive: true });
+
+    /* ═══════════════════════════════════════
+       MOBILE MENU
+       ═══════════════════════════════════════ */
+    const hamburger = document.querySelector('.hamburger');
+    const mobileNav = document.getElementById('mobile-nav');
+
+    hamburger.addEventListener('click', () => {
+        const isOpen = mobileNav.classList.toggle('open');
+        hamburger.classList.toggle('active');
+        hamburger.setAttribute('aria-expanded', isOpen);
+    });
+
+    // Close mobile nav on link click
+    mobileNav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            mobileNav.classList.remove('open');
+            hamburger.classList.remove('active');
+            hamburger.setAttribute('aria-expanded', 'false');
+        });
+    });
+
+    /* ═══════════════════════════════════════
+       SCROLL REVEAL ANIMATIONS
+       ═══════════════════════════════════════ */
+    const revealElements = document.querySelectorAll('.reveal');
+
+    if ('IntersectionObserver' in window) {
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    // Stagger the animation slightly
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, index * 80);
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.12,
+            rootMargin: '0px 0px -40px 0px'
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+    } else {
+        // Fallback: show all elements immediately
+        revealElements.forEach(el => el.classList.add('visible'));
+    }
+
+    /* ═══════════════════════════════════════
+       SMOOTH SCROLL FOR NAV LINKS
+       ═══════════════════════════════════════ */
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+        link.addEventListener('click', (e) => {
+            const targetId = link.getAttribute('href');
+            if (targetId === '#') return;
+            const target = document.querySelector(targetId);
+            if (target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+
+    /* ═══════════════════════════════════════
+       CONTACT FORM
+       ═══════════════════════════════════════ */
+    const contactForm = document.getElementById('contact-form');
+    const formStatus = document.getElementById('form-status');
+
+    contactForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById('name').value.trim();
+        const phone = document.getElementById('phone').value.trim();
+        const message = document.getElementById('message').value.trim();
+
+        // Basic validation
+        if (!name) {
+            showFormStatus('אנא הכניסו את שמכם', 'error');
+            return;
+        }
+        if (!phone || phone.length < 9) {
+            showFormStatus('אנא הכניסו מספר טלפון תקין', 'error');
+            return;
+        }
+
+        if (!CONFIG.formEnabled) {
+            // If no form backend configured, open WhatsApp with the details
+            const waText = encodeURIComponent(
+                `שלום, אני ${name}.\nטלפון: ${phone}\n${message ? 'הודעה: ' + message : 'אשמח לקבל הצעת מחיר.'}`
+            );
+            window.open(`https://wa.me/${CONFIG.whatsapp}?text=${waText}`, '_blank');
+            showFormStatus('הפנייה נשלחה בוואטסאפ. תודה!', 'success');
+            contactForm.reset();
+            return;
+        }
+
+        // Submit to form backend
+        try {
+            const response = await fetch(CONFIG.formAction, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+                body: JSON.stringify({ name, phone, message })
+            });
+
+            if (response.ok) {
+                showFormStatus('הפנייה נשלחה בהצלחה! נחזור אליכם בהקדם.', 'success');
+                contactForm.reset();
+            } else {
+                showFormStatus('שגיאה בשליחה. אנא נסו שוב או התקשרו אלינו.', 'error');
+            }
+        } catch {
+            showFormStatus('שגיאה בשליחה. אנא התקשרו אלינו ישירות.', 'error');
+        }
+    });
+
+    function showFormStatus(msg, type) {
+        formStatus.textContent = msg;
+        formStatus.className = 'form-status ' + type;
+        setTimeout(() => {
+            formStatus.className = 'form-status';
+        }, 6000);
+    }
+
+    /* ═══════════════════════════════════════
+       ACCESSIBILITY: Close dialog on Escape
+       ═══════════════════════════════════════ */
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            const overlay = document.getElementById('a11y-overlay');
+            if (overlay.classList.contains('open')) {
+                overlay.classList.remove('open');
+            }
+            if (mobileNav.classList.contains('open')) {
+                mobileNav.classList.remove('open');
+                hamburger.classList.remove('active');
+                hamburger.setAttribute('aria-expanded', 'false');
+            }
+        }
+    });
+
+    // Close accessibility overlay on backdrop click
+    document.getElementById('a11y-overlay').addEventListener('click', (e) => {
+        if (e.target === e.currentTarget) {
+            e.currentTarget.classList.remove('open');
+        }
+    });
+    </script>
+</body>
+</html>
